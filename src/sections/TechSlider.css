@@ -1,0 +1,73 @@
+.tech-slider {
+  overflow: hidden;
+
+  padding: 30px 0;
+
+  background-color: #050816;
+}
+
+.slider-track {
+  display: flex;
+
+  gap: 30px;
+
+  width: max-content;
+
+  animation: scroll 25s linear infinite;
+}
+
+.tech-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  padding: 15px 25px;
+
+  border-radius: 14px;
+
+  color: white;
+
+  font-weight: bold;
+
+  font-size: 18px;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s;
+
+  white-space: nowrap;
+}
+
+.tech-item:hover {
+  transform: translateY(-5px);
+
+  border-color: #3b82f6;
+
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+.tech-icon {
+  display: flex;
+
+  align-items: center;
+
+  font-size: 28px;
+}
+
+@keyframes scroll {
+
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+
+}

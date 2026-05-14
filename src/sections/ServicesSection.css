@@ -1,0 +1,181 @@
+.services-container {
+
+  width: 100%;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 0 40px;
+}
+.services-section {
+
+padding: 100px 0 70px 0;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(59, 130, 246, 0.12),
+      transparent 30%
+    ),
+    
+    #050816;
+   padding: 45px 0 50px 0;
+  color: white;
+}
+
+.services-header {
+
+  text-align: center;
+
+  max-width: 800px;
+
+  margin: auto auto 80px auto;
+}
+
+.services-header h2 {
+
+  font-size: 56px;
+
+  margin-bottom: 20px;
+}
+
+.services-header p {
+
+  color: #9ca3af;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+}
+
+.services-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.service-card {
+
+  position: relative;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 28px;
+
+  padding: 40px 30px;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.4s;
+}
+
+.service-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(59, 130, 246, 0.14);
+
+  top: -100px;
+  right: -100px;
+
+  filter: blur(70px);
+}
+
+.service-card:hover {
+
+  transform: translateY(-10px);
+
+  border-color:
+    rgba(59, 130, 246, 0.5);
+
+  box-shadow:
+    0 0 35px rgba(59, 130, 246, 0.2);
+}
+
+.service-icon {
+
+  width: 85px;
+  height: 85px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 24px;
+
+  margin-bottom: 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(59, 130, 246, 0.25),
+      rgba(59, 130, 246, 0.08)
+    );
+
+  color: #60a5fa;
+}
+
+.service-card h3 {
+
+  font-size: 28px;
+
+  margin-bottom: 18px;
+}
+
+.service-card p {
+
+  color: #9ca3af;
+
+  line-height: 1.8;
+
+  margin-bottom: 28px;
+}
+
+.service-card ul {
+
+  list-style: none;
+
+  padding: 0;
+}
+
+.service-card li {
+
+  margin-bottom: 14px;
+
+  color: #d1d5db;
+}
+
+@media (max-width: 900px) {
+
+  .services-section {
+
+    padding: 90px 25px;
+  }
+
+  .services-grid {
+
+    grid-template-columns: 1fr;
+  }
+
+  .services-header h2 {
+
+    font-size: 40px;
+  }
+
+}

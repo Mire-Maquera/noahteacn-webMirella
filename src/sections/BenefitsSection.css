@@ -1,0 +1,113 @@
+.benefits-section {
+  padding: 90px 0;
+  color: white;
+  overflow: hidden;
+
+  background: radial-gradient(
+      circle at top left,
+      rgba(59,130,246,0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(99,102,241,0.15),
+      transparent 45%
+    ),
+    #050816;
+}
+
+.benefits-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.benefits-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.benefits-header h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.benefits-header p {
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+/* GRID */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* CARD LIMPIA (sin borde ni hover) */
+.benefit-card {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 28px;
+  text-align: center;
+}
+
+/* 🔥 ICONO EN CUADRO (ESTO ES LO QUE TE FALTABA) */
+.icon-box {
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 15px auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+}
+
+/* imagen dentro del cuadrado */
+.icon-box img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+/* TEXTO */
+.benefit-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.benefit-card p {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* SIN EFECTOS */
+.benefit-card:hover {
+  transform: none;
+  box-shadow: none;
+  border: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefits-container {
+    padding: 0 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}

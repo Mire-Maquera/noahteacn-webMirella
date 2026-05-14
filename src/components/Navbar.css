@@ -1,0 +1,154 @@
+
+body { 
+  margin: 0; 
+  font-family: Arial, sans-serif; 
+  background-color: #050816; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+
+  background: rgba(5, 8, 22, 0.75);
+  backdrop-filter: blur(12px);
+
+  color: white;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+}
+
+/* IZQUIERDA */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-img {
+  height: 80px;
+  object-fit: contain;
+}
+
+.socials {
+  display: flex;
+  gap: 14px; /* 🔥 MÁS SEPARACIÓN del logo */
+  margin-left: 20px; /* 🔥 separación extra del logo */
+  align-items: center;
+}
+
+/* ICONO BASE */
+.social-icon {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 18px;
+
+  transition: 0.3s ease;
+
+  cursor: pointer;
+}
+
+/* HOVER BASE */
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* INSTAGRAM */
+.social-icon.ig:hover {
+  background: #E1306C;
+  box-shadow: 0 0 15px rgba(225,48,108,0.4);
+}
+
+/* FACEBOOK */
+.social-icon.fb:hover {
+  background: #1877F2;
+  box-shadow: 0 0 15px rgba(24,119,242,0.4);
+}
+
+/* LINKEDIN */
+.social-icon.in:hover {
+  background: #0A66C2;
+  box-shadow: 0 0 15px rgba(10,102,194,0.4);
+}
+
+/* WHATSAPP */
+.social-icon.wa:hover {
+  background: #25D366;
+  box-shadow: 0 0 15px rgba(37,211,102,0.4);
+}
+
+/* ICONO DENTRO */
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 14px;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  color: #3b82f6;
+}
+
+/* BOTÓN */
+.nav-button {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+
+  border: none;
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(37,99,235,0.6);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
