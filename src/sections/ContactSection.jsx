@@ -2,7 +2,8 @@ import "./ContactSection.css";
 
 function ContactSection() {
   return (
-    <section className="contact-section">
+    <section className="contact-section" id="contact">
+
       <div className="contact-container">
 
         {/* IZQUIERDA - FORMULARIO */}
@@ -32,6 +33,7 @@ function ContactSection() {
             <button type="submit">Iniciar asociación</button>
 
           </form>
+
         </div>
 
         {/* DERECHA - INFO */}
@@ -61,6 +63,7 @@ function ContactSection() {
         </div>
 
       </div>
+
     </section>
   );
 }

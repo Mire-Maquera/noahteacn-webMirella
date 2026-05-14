@@ -88,7 +88,7 @@ padding: 100px 0 70px 0;
   border-radius: 50%;
 
   background:
-    rgba(59, 130, 246, 0.14);
+    rgba(50, 211, 240, 0.14);
 
   top: -100px;
   right: -100px;
@@ -101,10 +101,10 @@ padding: 100px 0 70px 0;
   transform: translateY(-10px);
 
   border-color:
-    rgba(59, 130, 246, 0.5);
+    rgba(29, 215, 240, 0.5);
 
   box-shadow:
-    0 0 35px rgba(59, 130, 246, 0.2);
+    0 0 35px rgba(66, 231, 243, 0.2);
 }
 
 .service-icon {

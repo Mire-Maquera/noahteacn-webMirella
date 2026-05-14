@@ -1,0 +1,159 @@
+.experts-section {
+  position: relative;
+  width: 100%;
+  padding: 120px 0;
+  background: radial-gradient(circle at top left, #0f172a, #050816);
+  overflow: hidden;
+  color: white;
+}
+
+/* GLOW */
+.experts-section::before {
+  content: "";
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: rgba(59, 130, 246, 0.15);
+  filter: blur(120px);
+  top: -250px;
+  left: -200px;
+  border-radius: 50%;
+}
+
+.experts-section::after {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: rgba(168, 85, 247, 0.12);
+  filter: blur(140px);
+  bottom: -250px;
+  right: -200px;
+  border-radius: 50%;
+}
+
+/* 🔥 TITULO PRINCIPAL */
+.experts-container h2 {
+  font-size: 48px;
+  color: #820efb; /* morado */
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* SUBTITULO */
+.experts-container p {
+  font-size: 18px;
+  color: #9ca3af;
+  margin-bottom: 40px;
+}
+
+/* GRID CENTRADO */
+.experts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* CONTAINER */
+.experts-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+/* GRID */
+.experts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* CARD MÁS ALTA */
+.expert-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 12px; /* menos curvo como pediste */
+
+  overflow: hidden;
+  transition: 0.3s;
+
+  height: 420px; /* 🔥 MÁS ALTA */
+}
+
+.expert-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+/* IMAGEN MÁS GRANDE (tipo cintura para arriba) */
+.expert-img {
+  width: 100%;
+  height: 300px; /* 🔥 más alto para ver cuerpo */
+  overflow: hidden;
+}
+
+.expert-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.expert-card:hover img {
+  transform: scale(1.08);
+}
+
+/* TEXTO */
+.expert-content {
+  padding: 14px 16px;
+}
+
+.expert-card h3 {
+  margin: 8px 0 4px;
+  font-size: 17px;
+}
+
+.expert-role {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* LINEA */
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+}
+
+/* ESPECIALIDAD */
+.expert-specialty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.expert-specialty .icon {
+  color: #60a5fa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .experts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expert-card {
+    height: auto;
+  }
+
+  .expert-img {
+    height: 280px;
+  }
+}

@@ -62,9 +62,16 @@ function Navbar() {
       </ul>
 
       {/* BOTÓN */}
-      <button className="nav-button">
-        Solicitar proyecto
-      </button>
+      <button
+  className="nav-button"
+  onClick={() =>
+    document.getElementById("contact")?.scrollIntoView({
+      behavior: "smooth"
+    })
+  }
+>
+  Solicitar proyecto
+</button>
 
     </nav>
   );

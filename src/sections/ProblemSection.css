@@ -1,12 +1,7 @@
 .problem-section {
   width: 100%;
-  background:
-    radial-gradient(
-      circle at top left,
-      rgba(59, 130, 246, 0.08),
-      transparent 30%
-    ),
-    #050816;
+  background: #050816;
+    
 
   color: white;
   padding: 120px 0;
@@ -47,8 +42,8 @@
 
 .problem-card:hover {
   transform: translateY(-8px);
-  border-color: rgba(253, 62, 62, 0.5);
-  box-shadow: 0 0 30px rgba(239, 68, 68, 0.25);
+  border-color:  #01c5df;
+  box-shadow: 0 0 30px rgba(112, 0, 216, 0.25);
 }
 
 /* ICONO */
@@ -64,11 +59,11 @@
 
   background: linear-gradient(
     135deg,
-    rgba(59, 130, 246, 0.2),
-    rgba(59, 130, 246, 0.05)
+    rgba(8, 25, 82, 0.2),
+    rgba(18, 64, 95, 0.05)
   );
 
-  color: #60a5fa;
+  color: #820efb
 }
 
 /* TEXTO */
@@ -91,6 +86,8 @@
   font-size: 54px;
   line-height: 1.2;
   margin-bottom: 25px;
+  color: #01c5df;
+
 }
 
 .problem-content p {
@@ -101,7 +98,7 @@
 }
 
 .problem-content button {
-  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  background: linear-gradient(90deg, #820efb ,#9837ff);
   border: none;
   padding: 16px 30px;
   border-radius: 14px;
@@ -113,7 +110,8 @@
 
 .problem-content button:hover {
   transform: translateY(-4px);
-  box-shadow: 0 0 25px rgba(59, 130, 246, 0.4);
+  box-shadow: 0 0 25px rgba(130, 14, 251, 0.5);
+
 }
 
 /* CURSOR ANIMADO */

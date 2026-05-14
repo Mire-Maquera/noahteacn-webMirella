@@ -47,9 +47,16 @@
 .tech-item:hover {
   transform: translateY(-5px);
 
-  border-color: #3b82f6;
+  border: 1px solid transparent;
 
-  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  background:
+    linear-gradient(#050816, #050816) padding-box,
+    linear-gradient(90deg, #820efb, #01c5df) border-box;
+
+  box-shadow:
+    0 0 10px rgba(130, 14, 251, 0.25),
+    0 0 20px rgba(1, 197, 223, 0.25),
+    0 0 35px rgba(130, 14, 251, 0.15);
 }
 
 .tech-icon {

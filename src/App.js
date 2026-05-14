@@ -7,6 +7,7 @@ import PortfolioSection from "./sections/PortfolioSection";
 import BenefitsSection from "./sections/BenefitsSection";
 import ReviewsSection from "./sections/ReviewsSection";
 import ContactSection from "./sections/ContactSection";
+import ExpertsSection from "./sections/ExpertsSection";
 
 function App() {
 
@@ -33,10 +34,11 @@ function App() {
         <BenefitsSection />
 
         <PortfolioSection />
+         <ExpertsSection />
 
         <ReviewsSection />
 
-         <ContactSection />
+        <ContactSection />
 
         
 
