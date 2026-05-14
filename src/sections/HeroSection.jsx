@@ -58,21 +58,18 @@ function HeroSection() {
           }}
         >
 
-          <motion.img
-            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4"
-
-            alt="programador"
-
-            animate={{
-              y: [0, -15, 0]
-            }}
-
-            transition={{
-              duration: 3,
-              repeat: Infinity,
-              ease: "easeInOut"
-            }}
-          />
+         <motion.img
+  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+  alt="desarrollador con múltiples pantallas"
+  animate={{
+    y: [0, -15, 0],
+  }}
+  transition={{
+    duration: 3,
+    repeat: Infinity,
+    ease: "easeInOut",
+  }}
+/>
 
         </motion.div>
 
